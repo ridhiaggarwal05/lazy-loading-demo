@@ -1,0 +1,73 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;   /* Professional light gray */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main Container */
+.app-container {
+  text-align: center;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  width: 420px;
+}
+
+/* Title */
+.title {
+  margin-bottom: 25px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* Button */
+.load-btn {
+  padding: 10px 22px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #95cff4;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.load-btn:hover {
+  background-color: #95cff4;
+}
+
+/* Loading Text */
+.loading {
+  margin-top: 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* User Card */
+.user-card {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.user-card h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #111827;
+  font-size: 18px;
+}
+
+.user-card p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #374151;
+}
